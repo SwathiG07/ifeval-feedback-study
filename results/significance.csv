@@ -1,0 +1,10 @@
+comparison,method_a,method_b,n_paired,a_acc,b_acc,diff,both_pass,a_only_pass,b_only_pass,both_fail,p_value,significant_0_05
+B2 vs B1,B2,B1,100,0.73,0.72,0.01,66,7,6,21,1.0,False
+B3 (checker) vs B1,B3 (checker),B1,100,0.84,0.72,0.12,72,12,0,16,0.00048828125,True
+P-vague vs B1,P-vague,B1,100,0.82,0.72,0.1,72,10,0,18,0.001953125,True
+P-names vs B1,P-names,B1,100,0.84,0.72,0.12,72,12,0,16,0.00048828125,True
+P-full vs B1,P-full,B1,100,0.91,0.72,0.19,72,19,0,9,3.814697265625e-06,True
+L-full vs B1,L-full,B1,100,0.72,0.72,0.0,72,0,0,28,1.0,False
+P-full vs P-vague,P-full,P-vague,100,0.91,0.82,0.09,82,9,0,9,0.00390625,True
+P-full vs L-full,P-full,L-full,100,0.91,0.72,0.19,72,19,0,9,3.814697265625e-06,True
+P-full vs B3 (checker),P-full,B3 (checker),100,0.91,0.84,0.07,82,9,2,7,0.0654296875,False

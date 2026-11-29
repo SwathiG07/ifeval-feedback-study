@@ -1,0 +1,8 @@
+method,n_prompts,strict_prompt_acc,flagged_degenerate_finals,flagged_passed_strict,quality_adjusted_acc,flagged_pass_keys
+B1,100,0.72,3,1,0.71,2311
+B2,100,0.73,5,2,0.71,1675;2311
+B3,100,0.84,2,2,0.82,1512;2311
+P-vague,100,0.82,6,2,0.8,1823;2311
+P-names,100,0.84,5,2,0.82,1823;2311
+P-full,100,0.91,4,2,0.89,1823;2311
+L-full,100,0.72,3,1,0.71,2311

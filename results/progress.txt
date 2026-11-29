@@ -1,0 +1,5 @@
+Progress: 700/700 items done
+Current method: L-full
+Live API calls: 831
+Total logical calls: 1416
+Records saved: 700

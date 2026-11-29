@@ -1,0 +1,176 @@
+method,instruction_type,category,n,low_sample,strict_passed,strict_acc,loose_passed,loose_acc
+B1,change_case:capital_word_frequency,change_case,4,True,3,0.75,3,0.75
+B1,change_case:english_capital,change_case,3,True,2,0.6666666666666666,2,0.6666666666666666
+B1,change_case:english_lowercase,change_case,7,True,6,0.8571428571428571,6,0.8571428571428571
+B1,combination:repeat_prompt,combination,7,True,4,0.5714285714285714,4,0.5714285714285714
+B1,combination:two_responses,combination,2,True,0,0.0,0,0.0
+B1,detectable_content:number_placeholders,detectable_content,5,True,5,1.0,5,1.0
+B1,detectable_content:postscript,detectable_content,10,False,9,0.9,9,0.9
+B1,detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+B1,detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+B1,detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+B1,detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+B1,detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+B1,detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+B1,keywords:existence,keywords,7,True,6,0.8571428571428571,6,0.8571428571428571
+B1,keywords:forbidden_words,keywords,10,False,8,0.8,9,0.9
+B1,keywords:frequency,keywords,3,True,3,1.0,3,1.0
+B1,keywords:letter_frequency,keywords,5,True,2,0.4,2,0.4
+B1,language:response_language,language,5,True,5,1.0,5,1.0
+B1,length_constraints:nth_paragraph_first_word,length_constraints,4,True,1,0.25,2,0.5
+B1,length_constraints:number_paragraphs,length_constraints,4,True,2,0.5,2,0.5
+B1,length_constraints:number_sentences,length_constraints,7,True,3,0.42857142857142855,3,0.42857142857142855
+B1,length_constraints:number_words,length_constraints,11,False,7,0.6363636363636364,7,0.6363636363636364
+B1,punctuation:no_comma,punctuation,13,False,12,0.9230769230769231,12,0.9230769230769231
+B1,startend:end_checker,startend,4,True,3,0.75,3,0.75
+B1,startend:quotation,startend,8,True,7,0.875,8,1.0
+B2,change_case:capital_word_frequency,change_case,4,True,3,0.75,3,0.75
+B2,change_case:english_capital,change_case,3,True,2,0.6666666666666666,2,0.6666666666666666
+B2,change_case:english_lowercase,change_case,7,True,5,0.7142857142857143,5,0.7142857142857143
+B2,combination:repeat_prompt,combination,7,True,1,0.14285714285714285,1,0.14285714285714285
+B2,combination:two_responses,combination,2,True,2,1.0,2,1.0
+B2,detectable_content:number_placeholders,detectable_content,5,True,4,0.8,4,0.8
+B2,detectable_content:postscript,detectable_content,10,False,9,0.9,9,0.9
+B2,detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+B2,detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+B2,detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+B2,detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+B2,detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+B2,detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+B2,keywords:existence,keywords,7,True,7,1.0,7,1.0
+B2,keywords:forbidden_words,keywords,10,False,10,1.0,10,1.0
+B2,keywords:frequency,keywords,3,True,3,1.0,3,1.0
+B2,keywords:letter_frequency,keywords,5,True,3,0.6,3,0.6
+B2,language:response_language,language,5,True,5,1.0,5,1.0
+B2,length_constraints:nth_paragraph_first_word,length_constraints,4,True,0,0.0,2,0.5
+B2,length_constraints:number_paragraphs,length_constraints,4,True,3,0.75,3,0.75
+B2,length_constraints:number_sentences,length_constraints,7,True,3,0.42857142857142855,3,0.42857142857142855
+B2,length_constraints:number_words,length_constraints,11,False,7,0.6363636363636364,7,0.6363636363636364
+B2,punctuation:no_comma,punctuation,13,False,11,0.8461538461538461,11,0.8461538461538461
+B2,startend:end_checker,startend,4,True,3,0.75,3,0.75
+B2,startend:quotation,startend,8,True,8,1.0,8,1.0
+B3 (checker),change_case:capital_word_frequency,change_case,4,True,4,1.0,4,1.0
+B3 (checker),change_case:english_capital,change_case,3,True,2,0.6666666666666666,2,0.6666666666666666
+B3 (checker),change_case:english_lowercase,change_case,7,True,7,1.0,7,1.0
+B3 (checker),combination:repeat_prompt,combination,7,True,4,0.5714285714285714,4,0.5714285714285714
+B3 (checker),combination:two_responses,combination,2,True,2,1.0,2,1.0
+B3 (checker),detectable_content:number_placeholders,detectable_content,5,True,5,1.0,5,1.0
+B3 (checker),detectable_content:postscript,detectable_content,10,False,9,0.9,9,0.9
+B3 (checker),detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+B3 (checker),detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+B3 (checker),detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+B3 (checker),detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+B3 (checker),detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+B3 (checker),detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+B3 (checker),keywords:existence,keywords,7,True,7,1.0,7,1.0
+B3 (checker),keywords:forbidden_words,keywords,10,False,9,0.9,9,0.9
+B3 (checker),keywords:frequency,keywords,3,True,3,1.0,3,1.0
+B3 (checker),keywords:letter_frequency,keywords,5,True,4,0.8,5,1.0
+B3 (checker),language:response_language,language,5,True,5,1.0,5,1.0
+B3 (checker),length_constraints:nth_paragraph_first_word,length_constraints,4,True,3,0.75,3,0.75
+B3 (checker),length_constraints:number_paragraphs,length_constraints,4,True,3,0.75,3,0.75
+B3 (checker),length_constraints:number_sentences,length_constraints,7,True,4,0.5714285714285714,4,0.5714285714285714
+B3 (checker),length_constraints:number_words,length_constraints,11,False,9,0.8181818181818182,9,0.8181818181818182
+B3 (checker),punctuation:no_comma,punctuation,13,False,12,0.9230769230769231,13,1.0
+B3 (checker),startend:end_checker,startend,4,True,3,0.75,3,0.75
+B3 (checker),startend:quotation,startend,8,True,7,0.875,8,1.0
+P-vague,change_case:capital_word_frequency,change_case,4,True,4,1.0,4,1.0
+P-vague,change_case:english_capital,change_case,3,True,2,0.6666666666666666,2,0.6666666666666666
+P-vague,change_case:english_lowercase,change_case,7,True,6,0.8571428571428571,6,0.8571428571428571
+P-vague,combination:repeat_prompt,combination,7,True,4,0.5714285714285714,4,0.5714285714285714
+P-vague,combination:two_responses,combination,2,True,2,1.0,2,1.0
+P-vague,detectable_content:number_placeholders,detectable_content,5,True,5,1.0,5,1.0
+P-vague,detectable_content:postscript,detectable_content,10,False,10,1.0,10,1.0
+P-vague,detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+P-vague,detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+P-vague,detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+P-vague,detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+P-vague,detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+P-vague,detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+P-vague,keywords:existence,keywords,7,True,6,0.8571428571428571,6,0.8571428571428571
+P-vague,keywords:forbidden_words,keywords,10,False,8,0.8,9,0.9
+P-vague,keywords:frequency,keywords,3,True,3,1.0,3,1.0
+P-vague,keywords:letter_frequency,keywords,5,True,3,0.6,3,0.6
+P-vague,language:response_language,language,5,True,5,1.0,5,1.0
+P-vague,length_constraints:nth_paragraph_first_word,length_constraints,4,True,2,0.5,3,0.75
+P-vague,length_constraints:number_paragraphs,length_constraints,4,True,3,0.75,3,0.75
+P-vague,length_constraints:number_sentences,length_constraints,7,True,5,0.7142857142857143,5,0.7142857142857143
+P-vague,length_constraints:number_words,length_constraints,11,False,6,0.5454545454545454,6,0.5454545454545454
+P-vague,punctuation:no_comma,punctuation,13,False,12,0.9230769230769231,12,0.9230769230769231
+P-vague,startend:end_checker,startend,4,True,3,0.75,3,0.75
+P-vague,startend:quotation,startend,8,True,8,1.0,8,1.0
+P-names,change_case:capital_word_frequency,change_case,4,True,3,0.75,3,0.75
+P-names,change_case:english_capital,change_case,3,True,2,0.6666666666666666,2,0.6666666666666666
+P-names,change_case:english_lowercase,change_case,7,True,7,1.0,7,1.0
+P-names,combination:repeat_prompt,combination,7,True,4,0.5714285714285714,4,0.5714285714285714
+P-names,combination:two_responses,combination,2,True,2,1.0,2,1.0
+P-names,detectable_content:number_placeholders,detectable_content,5,True,5,1.0,5,1.0
+P-names,detectable_content:postscript,detectable_content,10,False,10,1.0,10,1.0
+P-names,detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+P-names,detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+P-names,detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+P-names,detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+P-names,detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+P-names,detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+P-names,keywords:existence,keywords,7,True,7,1.0,7,1.0
+P-names,keywords:forbidden_words,keywords,10,False,9,0.9,9,0.9
+P-names,keywords:frequency,keywords,3,True,3,1.0,3,1.0
+P-names,keywords:letter_frequency,keywords,5,True,3,0.6,3,0.6
+P-names,language:response_language,language,5,True,5,1.0,5,1.0
+P-names,length_constraints:nth_paragraph_first_word,length_constraints,4,True,3,0.75,3,0.75
+P-names,length_constraints:number_paragraphs,length_constraints,4,True,3,0.75,3,0.75
+P-names,length_constraints:number_sentences,length_constraints,7,True,6,0.8571428571428571,6,0.8571428571428571
+P-names,length_constraints:number_words,length_constraints,11,False,6,0.5454545454545454,6,0.5454545454545454
+P-names,punctuation:no_comma,punctuation,13,False,13,1.0,13,1.0
+P-names,startend:end_checker,startend,4,True,3,0.75,3,0.75
+P-names,startend:quotation,startend,8,True,8,1.0,8,1.0
+P-full,change_case:capital_word_frequency,change_case,4,True,4,1.0,4,1.0
+P-full,change_case:english_capital,change_case,3,True,3,1.0,3,1.0
+P-full,change_case:english_lowercase,change_case,7,True,7,1.0,7,1.0
+P-full,combination:repeat_prompt,combination,7,True,4,0.5714285714285714,4,0.5714285714285714
+P-full,combination:two_responses,combination,2,True,2,1.0,2,1.0
+P-full,detectable_content:number_placeholders,detectable_content,5,True,5,1.0,5,1.0
+P-full,detectable_content:postscript,detectable_content,10,False,10,1.0,10,1.0
+P-full,detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+P-full,detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+P-full,detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+P-full,detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+P-full,detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+P-full,detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+P-full,keywords:existence,keywords,7,True,6,0.8571428571428571,6,0.8571428571428571
+P-full,keywords:forbidden_words,keywords,10,False,10,1.0,10,1.0
+P-full,keywords:frequency,keywords,3,True,3,1.0,3,1.0
+P-full,keywords:letter_frequency,keywords,5,True,3,0.6,3,0.6
+P-full,language:response_language,language,5,True,5,1.0,5,1.0
+P-full,length_constraints:nth_paragraph_first_word,length_constraints,4,True,2,0.5,3,0.75
+P-full,length_constraints:number_paragraphs,length_constraints,4,True,4,1.0,4,1.0
+P-full,length_constraints:number_sentences,length_constraints,7,True,7,1.0,7,1.0
+P-full,length_constraints:number_words,length_constraints,11,False,8,0.7272727272727273,8,0.7272727272727273
+P-full,punctuation:no_comma,punctuation,13,False,12,0.9230769230769231,12,0.9230769230769231
+P-full,startend:end_checker,startend,4,True,4,1.0,4,1.0
+P-full,startend:quotation,startend,8,True,8,1.0,8,1.0
+L-full,change_case:capital_word_frequency,change_case,4,True,3,0.75,3,0.75
+L-full,change_case:english_capital,change_case,3,True,2,0.6666666666666666,2,0.6666666666666666
+L-full,change_case:english_lowercase,change_case,7,True,6,0.8571428571428571,6,0.8571428571428571
+L-full,combination:repeat_prompt,combination,7,True,4,0.5714285714285714,4,0.5714285714285714
+L-full,combination:two_responses,combination,2,True,0,0.0,0,0.0
+L-full,detectable_content:number_placeholders,detectable_content,5,True,5,1.0,5,1.0
+L-full,detectable_content:postscript,detectable_content,10,False,9,0.9,9,0.9
+L-full,detectable_format:constrained_response,detectable_format,2,True,2,1.0,2,1.0
+L-full,detectable_format:json_format,detectable_format,1,True,1,1.0,1,1.0
+L-full,detectable_format:multiple_sections,detectable_format,3,True,3,1.0,3,1.0
+L-full,detectable_format:number_bullet_lists,detectable_format,5,True,5,1.0,5,1.0
+L-full,detectable_format:number_highlighted_sections,detectable_format,9,True,9,1.0,9,1.0
+L-full,detectable_format:title,detectable_format,6,True,6,1.0,6,1.0
+L-full,keywords:existence,keywords,7,True,6,0.8571428571428571,6,0.8571428571428571
+L-full,keywords:forbidden_words,keywords,10,False,8,0.8,9,0.9
+L-full,keywords:frequency,keywords,3,True,3,1.0,3,1.0
+L-full,keywords:letter_frequency,keywords,5,True,2,0.4,2,0.4
+L-full,language:response_language,language,5,True,5,1.0,5,1.0
+L-full,length_constraints:nth_paragraph_first_word,length_constraints,4,True,1,0.25,2,0.5
+L-full,length_constraints:number_paragraphs,length_constraints,4,True,2,0.5,2,0.5
+L-full,length_constraints:number_sentences,length_constraints,7,True,3,0.42857142857142855,3,0.42857142857142855
+L-full,length_constraints:number_words,length_constraints,11,False,6,0.5454545454545454,6,0.5454545454545454
+L-full,punctuation:no_comma,punctuation,13,False,12,0.9230769230769231,12,0.9230769230769231
+L-full,startend:end_checker,startend,4,True,3,0.75,3,0.75
+L-full,startend:quotation,startend,8,True,7,0.875,8,1.0
